@@ -3,13 +3,13 @@ from frappe.model.naming import make_autoname
 from datetime import datetime
 
 def autoname(doc, method=None):
-    # Get year dynamically
+    # Get current year
     current_year = datetime.today().year
 
-    # Get job type in upper case
+    # Normalize job_type to uppercase
     job_type = (doc.custom_job_type or "").strip().upper()
 
-    # Decide prefix based on job_type
+    # Set prefix based on job_type
     if job_type == "AUDIT":
         prefix = f"STR/AUDIT/{current_year}/."
     elif job_type == "PMC":
@@ -17,21 +17,20 @@ def autoname(doc, method=None):
     else:
         prefix = f"STR/QUOT/{current_year}/."
 
-    # Generate base name using counter
-    base_name = make_autoname(prefix + "###")
-
-    # Check if it's an amendment
+    # If this is an amendment
     if doc.amended_from:
-        # Get existing revision count
-        existing_revisions = frappe.get_all(
-            "Quotation",
-            filters={"amended_from": doc.amended_from},
-            fields=["name"]
-        )
-        revision_count = len(existing_revisions) + 1
-        doc.name = f"{base_name}-R{revision_count}"
+        # Extract the base name (remove -R if already amended)
+        base = doc.amended_from
+        if "-R" in base:
+            base = base.split("-R")[0]
+
+        # Count existing revisions for that original quotation
+        existing_revisions = frappe.db.count("Quotation", {"amended_from": doc.amended_from})
+        revision_no = existing_revisions + 1
+        doc.name = f"{base}-R{revision_no}"
     else:
-        doc.name = base_name
+        # New quotation, generate new name
+        doc.name = make_autoname(prefix + "###")
 
 @frappe.whitelist()
 def get_templates_and_tests(job_type, job_sub_type):

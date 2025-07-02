@@ -1,8 +1,13 @@
 frappe.ui.form.on('Quotation', {
     onload: function (frm) {
         set_template_filters(frm);
+        set_site_address_display(frm);
     },
 
+    custom_site_address: function(frm) {
+        set_site_address_display(frm);
+    },
+    
     custom_job_type: function (frm) {
         update_templates_and_table(frm);
     },
@@ -26,7 +31,7 @@ function set_template_filters(frm) {
             }
         };
     });
-    
+
     frm.set_query("custom_scope_of_work_template", function () {
         return {
             filters: {
@@ -92,4 +97,22 @@ function fetch_tests_by_template(template_name, frm) {
             frm.refresh_field("custom_test_table");
         }
     });
+}
+
+function set_site_address_display(frm) {
+    if (frm.doc.custom_site_address) {
+        frappe.call({
+            method: "frappe.contacts.doctype.address.address.get_address_display",
+            args: {
+                "address_dict": frm.doc.custom_site_address
+            },
+            callback: function(r) {
+                if (r.message) {
+                    frm.set_value("custom_address_of_site", r.message);
+                }
+            }
+        });
+    } else {
+        frm.set_value("custom_address_of_site", "");
+    }
 }
