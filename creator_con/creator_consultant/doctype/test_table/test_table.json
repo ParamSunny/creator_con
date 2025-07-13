@@ -7,7 +7,9 @@
  "engine": "InnoDB",
  "field_order": [
   "tests",
-  "points"
+  "points",
+  "test_image",
+  "test_description"
  ],
  "fields": [
   {
@@ -23,13 +25,23 @@
    "in_list_view": 1,
    "label": "Points",
    "reqd": 1
+  },
+  {
+   "fieldname": "test_image",
+   "fieldtype": "Attach",
+   "label": "Test Image"
+  },
+  {
+   "fieldname": "test_description",
+   "fieldtype": "Long Text",
+   "label": "Test Description"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2025-07-01 22:28:13.216179",
+ "modified": "2025-07-13 21:46:21.714266",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Test Table",

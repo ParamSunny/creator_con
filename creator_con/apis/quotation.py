@@ -51,7 +51,7 @@ def get_templates_and_tests(job_type, job_sub_type):
         test_details = frappe.get_all(
             "Test Table",
             filters={"parent": test_template, "parenttype": "Test Template"},
-            fields=["tests", "points"]
+            fields=["tests", "points","test_image","test_description"]
         )
 
     return {
@@ -65,5 +65,5 @@ def get_test_details_by_template_name(template_name):
     return frappe.get_all(
         "Test Table",
         filters={"parent": template_name, "parenttype": "Test Template"},
-        fields=["tests", "points"]
+        fields=["tests", "points","test_image","test_description"]
     )
