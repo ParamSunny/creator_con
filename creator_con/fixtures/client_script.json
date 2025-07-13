@@ -1,0 +1,13 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Quotation",
+  "enabled": 1,
+  "modified": "2025-07-12 14:54:53.433495",
+  "module": null,
+  "name": "HTML to PDF",
+  "script": "frappe.ui.form.on('Quotation', {\n    refresh(frm) {\n        frm.add_custom_button('Download PDF', () => {\n            const url = `/api/method/creator_con.apis.print_format.custom_download_pdf`+`?doctype=Quotation&docname=${frm.doc.name}`;\n            window.open(url, '_blank');\n        });\n    }\n});",
+  "view": "Form"
+ }
+]
