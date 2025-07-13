@@ -72,6 +72,8 @@ function update_templates_and_table(frm) {
                     const child = frm.add_child("custom_test_table");
                     child.tests = row.tests;
                     child.points = row.points;
+                    child.test_image =  row.test_image;
+                    child.test_description= row.test_description;
                 });
                 frm.refresh_field("custom_test_table");
             }
@@ -93,6 +95,8 @@ function fetch_tests_by_template(template_name, frm) {
                 const child = frm.add_child("custom_test_table");
                 child.tests = row.tests;
                 child.points = row.points;
+                child.test_image =  row.test_image;
+                child.test_description= row.test_description;
             });
             frm.refresh_field("custom_test_table");
         }
