@@ -258,5 +258,11 @@ fixtures = [
         "filters": {
             "name": ["in", ["Quotation Print Format"]]
         }
+    },
+    {
+        "doctype": "Client Script",
+        "filters": {
+            "name": ["in", ["HTML to PDF"]]
+        }
     }
 ]
