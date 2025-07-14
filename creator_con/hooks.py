@@ -264,5 +264,11 @@ fixtures = [
         "filters": {
             "name": ["in", ["HTML to PDF"]]
         }
+    },
+    {
+        "doctype": "Client Script",
+        "filters": {
+            "name": ["in", ["Project Creation"]]
+        }
     }
 ]

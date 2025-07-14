@@ -67,3 +67,18 @@ def get_test_details_by_template_name(template_name):
         filters={"parent": template_name, "parenttype": "Test Template"},
         fields=["tests", "points","test_image","test_description"]
     )
+    
+
+@frappe.whitelist()
+def create_project_from_quotation(quotation_name):
+    quotation = frappe.get_doc("Quotation", quotation_name)
+
+    project = frappe.new_doc("Project")
+    project.project_name = f"{quotation.customer_name} - {quotation.name}"
+    project.customer = quotation.party_name
+    project.expected_start_date = frappe.utils.nowdate()
+    project.expected_end_date = frappe.utils.add_days(frappe.utils.nowdate(), 30)
+    project.status = "Open"
+
+    return project.as_dict()
+
