@@ -9,5 +9,16 @@
   "name": "Project Creation",
   "script": "frappe.ui.form.on('Quotation', {\n    refresh: function(frm) {\n        if (frm.doc.docstatus === 1) { // Submitted\n            frm.add_custom_button(__('Project'), function() {\n                frappe.new_doc('Project', {\n                    project_name: frm.doc.customer_name + \" - \" + frm.doc.name,\n                    customer: frm.doc.party_name,\n                    expected_start_date: frappe.datetime.nowdate(),\n                    expected_end_date: frappe.datetime.add_days(frappe.datetime.nowdate(), 30),\n                    status: \"Open\",\n                    // Add more fields if you want to pre-fill\n                });\n            }, __('Create'));\n        }\n    }\n});\n",
   "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Quotation",
+  "enabled": 1,
+  "modified": "2025-07-12 14:54:53.433495",
+  "module": null,
+  "name": "HTML to PDF",
+  "script": "frappe.ui.form.on('Quotation', {\n    refresh(frm) {\n        frm.add_custom_button('Download PDF', () => {\n            const url = `/api/method/creator_con.apis.print_format.custom_download_pdf`+`?doctype=Quotation&docname=${frm.doc.name}`;\n            window.open(url, '_blank');\n        });\n    }\n});",
+  "view": "Form"
  }
 ]
