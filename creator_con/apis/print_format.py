@@ -17,7 +17,7 @@ def custom_download_pdf(doctype, docname):
 
     pdf = get_pdf(html, options={
         "margin-top": "25mm",
-        "margin-bottom": "56mm",
+        "margin-bottom": "58mm",
         "margin-left": "0mm",
         "margin-right": "0mm"
     })
