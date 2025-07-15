@@ -6,7 +6,8 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "job_type"
+  "job_type",
+  "greetings"
  ],
  "fields": [
   {
@@ -16,12 +17,17 @@
    "in_standard_filter": 1,
    "label": "Job Type Name",
    "unique": 1
+  },
+  {
+   "fieldname": "greetings",
+   "fieldtype": "Text Editor",
+   "label": "Greetings"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-06-26 13:25:05.948252",
+ "modified": "2025-07-15 16:02:48.210591",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Job Type",

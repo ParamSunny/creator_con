@@ -17,9 +17,9 @@ def custom_download_pdf(doctype, docname):
 
     pdf = get_pdf(html, options={
         "margin-top": "25mm",
-        "margin-bottom": "55mm",
-        # "margin-left": "20mm",
-        # "margin-right": "20mm"
+        "margin-bottom": "56mm",
+        "margin-left": "0mm",
+        "margin-right": "0mm"
     })
 
     frappe.local.response.filename = f"{docname}.pdf"
