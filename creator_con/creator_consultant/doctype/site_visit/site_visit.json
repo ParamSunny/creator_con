@@ -1,0 +1,111 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-18 12:24:49.126118",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "job_details_section",
+  "job_no",
+  "customer",
+  "drawing_no",
+  "revision",
+  "column_break_hmso",
+  "site_visit_date",
+  "plot_no",
+  "section_break_xhbk",
+  "observation_if_any",
+  "section_break_ekpg",
+  "site_visit_table"
+ ],
+ "fields": [
+  {
+   "fieldname": "job_no",
+   "fieldtype": "Link",
+   "label": "Job No",
+   "options": "Project"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "plot_no",
+   "fieldtype": "Small Text",
+   "label": "Plot No"
+  },
+  {
+   "fieldname": "drawing_no",
+   "fieldtype": "Data",
+   "label": "Drawing No"
+  },
+  {
+   "fieldname": "revision",
+   "fieldtype": "Data",
+   "label": "Revision"
+  },
+  {
+   "fieldname": "site_visit_table",
+   "fieldtype": "Table",
+   "label": "Site Visit Table",
+   "options": "Site Visit Table"
+  },
+  {
+   "fieldname": "observation_if_any",
+   "fieldtype": "Small Text",
+   "label": "Observation"
+  },
+  {
+   "fieldname": "site_visit_date",
+   "fieldtype": "Date",
+   "label": "Site Visit Date"
+  },
+  {
+   "fieldname": "section_break_ekpg",
+   "fieldtype": "Section Break",
+   "label": "Test Details"
+  },
+  {
+   "fieldname": "job_details_section",
+   "fieldtype": "Section Break",
+   "label": "Job Details"
+  },
+  {
+   "fieldname": "section_break_xhbk",
+   "fieldtype": "Section Break",
+   "label": "Observation Details"
+  },
+  {
+   "fieldname": "column_break_hmso",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-18 13:45:39.610351",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Site Visit",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
