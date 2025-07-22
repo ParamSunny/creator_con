@@ -4,6 +4,17 @@
   "doctype": "Client Script",
   "dt": "Quotation",
   "enabled": 1,
+  "modified": "2025-07-22 17:32:23.219540",
+  "module": null,
+  "name": "HTML to PDF",
+  "script": "// frappe.ui.form.on('Quotation', {\n//     refresh(frm) {\n//         frm.add_custom_button('Download PDF', () => {\n//             const url = `/api/method/creator_con.apis.print_format.custom_download_pdf`+`?doctype=Quotation&docname=${frm.doc.name}`;\n//             window.open(url, '_blank');\n//         });\n//     }\n// });\nfrappe.ui.form.on('Quotation', {\n    refresh(frm) {\n        frm.add_custom_button('Download PDF', () => {\n            const dialog = new frappe.ui.Dialog({\n                title: 'Download PDF Options',\n                fields: [\n                    {\n                        label: 'Include Footer?',\n                        fieldname: 'include_footer',\n                        fieldtype: 'Check',\n                        default: 1\n                    }\n                ],\n                primary_action_label: 'Download',\n                primary_action(values) {\n                    const with_footer = values.include_footer ? 1 : 0;\n                    const url = `/api/method/creator_con.apis.print_format.custom_download_pdf` +\n                        `?doctype=Quotation&docname=${frm.doc.name}&letterhead=${with_footer}`;\n                    window.open(url, '_blank');\n                    dialog.hide();\n                }\n            });\n            dialog.show();\n        });\n    }\n});\n\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Quotation",
+  "enabled": 1,
   "modified": "2025-07-14 22:54:36.724141",
   "module": null,
   "name": "Project Creation",
