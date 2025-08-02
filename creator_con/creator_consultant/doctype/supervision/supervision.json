@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:STR/SUP/{YYYY}/{###}",
+ "creation": "2025-08-02 13:40:55.025793",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "reciever_details_section",
+  "customer",
+  "site_address",
+  "address",
+  "column_break_rbua",
+  "issue_date",
+  "reciever__to",
+  "reciever_details",
+  "project"
+ ],
+ "fields": [
+  {
+   "fieldname": "issue_date",
+   "fieldtype": "Date",
+   "label": "Issue Date"
+  },
+  {
+   "fieldname": "reciever__to",
+   "fieldtype": "Link",
+   "label": "Reciever / To",
+   "options": "Government Officials"
+  },
+  {
+   "fetch_from": "reciever__to.name_with_address",
+   "fieldname": "reciever_details",
+   "fieldtype": "Small Text",
+   "label": "Reciever Details",
+   "options": "Government Officials",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "project.customer",
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "depends_on": "eval:!doc.project",
+   "fieldname": "site_address",
+   "fieldtype": "Link",
+   "label": "Site Address",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "reciever_details_section",
+   "fieldtype": "Section Break",
+   "label": "Reciever Details"
+  },
+  {
+   "fieldname": "column_break_rbua",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Project",
+   "options": "Project"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-02 14:36:52.790296",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Supervision",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

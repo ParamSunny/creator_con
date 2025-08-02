@@ -15,10 +15,10 @@
   "doctype": "Client Script",
   "dt": "Quotation",
   "enabled": 1,
-  "modified": "2025-07-14 22:54:36.724141",
+  "modified": "2025-08-02 14:14:58.589399",
   "module": null,
   "name": "Project Creation",
-  "script": "frappe.ui.form.on('Quotation', {\n    refresh: function(frm) {\n        if (frm.doc.docstatus === 1) { // Submitted\n            frm.add_custom_button(__('Project'), function() {\n                frappe.new_doc('Project', {\n                    project_name: frm.doc.customer_name + \" - \" + frm.doc.name,\n                    customer: frm.doc.party_name,\n                    expected_start_date: frappe.datetime.nowdate(),\n                    expected_end_date: frappe.datetime.add_days(frappe.datetime.nowdate(), 30),\n                    status: \"Open\",\n                    // Add more fields if you want to pre-fill\n                });\n            }, __('Create'));\n        }\n    }\n});\n",
+  "script": "frappe.ui.form.on('Quotation', {\n    refresh: function(frm) {\n        if (frm.doc.docstatus === 1) { // Submitted\n            frm.add_custom_button(__('Project'), function() {\n                frappe.new_doc('Project', {\n                    project_name: frm.doc.customer_name + \" - \" + frm.doc.name,\n                    customer: frm.doc.party_name,\n                    custom_quotation:frm.doc.name,\n                    expected_start_date: frappe.datetime.nowdate(),\n                    expected_end_date: frappe.datetime.add_days(frappe.datetime.nowdate(), 30),\n                    status: \"Open\",\n                    // Add more fields if you want to pre-fill\n                });\n            }, __('Create'));\n        }\n    }\n});\n",
   "view": "Form"
  }
 ]

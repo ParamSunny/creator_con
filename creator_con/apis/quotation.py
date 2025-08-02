@@ -76,6 +76,7 @@ def create_project_from_quotation(quotation_name):
     project = frappe.new_doc("Project")
     project.project_name = f"{quotation.customer_name} - {quotation.name}"
     project.customer = quotation.party_name
+    project.custom_quotation = quotation.name
     project.expected_start_date = frappe.utils.nowdate()
     project.expected_end_date = frappe.utils.add_days(frappe.utils.nowdate(), 30)
     project.status = "Open"
