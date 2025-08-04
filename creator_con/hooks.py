@@ -256,7 +256,7 @@ fixtures = [
     {
         "doctype": "Print Format",
         "filters": {
-            "name": ["in", ["Certificate Print","Quotation Print Format"]]
+            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST"]]
         }
     },
     {
