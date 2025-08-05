@@ -1,0 +1,101 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:STR/ACCP/{YYYY}/{###}",
+ "creation": "2025-08-04 16:49:45.334966",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "to",
+  "receiver_details",
+  "address",
+  "midc",
+  "column_break_ddkz",
+  "appointment_date",
+  "issue_date",
+  "owners",
+  "amended_form"
+ ],
+ "fields": [
+  {
+   "fieldname": "to",
+   "fieldtype": "Link",
+   "label": "To",
+   "options": "Government Officials"
+  },
+  {
+   "fieldname": "owners",
+   "fieldtype": "Link",
+   "label": "Owners",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "column_break_ddkz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "owners.primary_address",
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "midc",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "MIDC"
+  },
+  {
+   "fieldname": "amended_form",
+   "fieldtype": "Link",
+   "label": "Amended Form",
+   "no_copy": 1,
+   "options": "Acceptance Letter",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fetch_from": "to.name_with_address",
+   "fieldname": "receiver_details",
+   "fieldtype": "Small Text",
+   "label": "Receiver Details"
+  },
+  {
+   "fieldname": "issue_date",
+   "fieldtype": "Date",
+   "label": "Issue Date"
+  },
+  {
+   "fieldname": "appointment_date",
+   "fieldtype": "Date",
+   "label": "Appointment Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-05 14:11:56.462632",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Acceptance Letter",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
