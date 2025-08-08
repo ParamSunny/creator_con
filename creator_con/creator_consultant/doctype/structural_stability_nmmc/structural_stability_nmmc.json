@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:STR/CLC/{YYYY}/{###}",
+ "creation": "2025-08-07 23:03:22.233110",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "project_name",
+  "site_address",
+  "owner_names",
+  "column_break_kcxm",
+  "issue_date",
+  "to",
+  "reciever_address"
+ ],
+ "fields": [
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fetch_from": "project_name.custom_site_address",
+   "fieldname": "site_address",
+   "fieldtype": "Data",
+   "label": "Site Address",
+   "options": "Project"
+  },
+  {
+   "fieldname": "owner_names",
+   "fieldtype": "Data",
+   "label": "Owner Names"
+  },
+  {
+   "fieldname": "column_break_kcxm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to",
+   "fieldtype": "Link",
+   "label": "To",
+   "options": "Government Officials"
+  },
+  {
+   "fetch_from": "to.name_with_address",
+   "fieldname": "reciever_address",
+   "fieldtype": "Small Text",
+   "label": "Reciever Address",
+   "options": "Government Officials",
+   "read_only": 1
+  },
+  {
+   "fieldname": "issue_date",
+   "fieldtype": "Date",
+   "label": "Issue Date",
+   "options": "project"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-08 11:05:10.134562",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "STRUCTURAL STABILITY NMMC",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
