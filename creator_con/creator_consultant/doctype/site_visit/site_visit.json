@@ -10,6 +10,7 @@
   "customer",
   "drawing_no",
   "revision",
+  "structure_engineer",
   "column_break_hmso",
   "site_visit_date",
   "plot_no",
@@ -26,12 +27,14 @@
    "options": "Project"
   },
   {
+   "fetch_from": "job_no.customer",
    "fieldname": "customer",
    "fieldtype": "Link",
    "label": "Customer",
    "options": "Customer"
   },
   {
+   "fetch_from": "job_no.custom_site_address",
    "fieldname": "plot_no",
    "fieldtype": "Small Text",
    "label": "Plot No"
@@ -80,12 +83,18 @@
   {
    "fieldname": "column_break_hmso",
    "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "structure_engineer",
+   "fieldtype": "Link",
+   "label": "Structure Engineer",
+   "options": "Employee"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-07-18 13:45:39.610351",
+ "modified": "2025-08-12 11:35:32.596927",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Site Visit",
