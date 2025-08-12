@@ -11,13 +11,18 @@
   "drawing_no",
   "revision",
   "structure_engineer",
+  "table_template",
   "column_break_hmso",
   "site_visit_date",
   "plot_no",
   "section_break_xhbk",
   "observation_if_any",
   "section_break_ekpg",
-  "site_visit_table"
+  "site_visit_table",
+  "site_visit__images_section",
+  "images",
+  "signature_section",
+  "signature"
  ],
  "fields": [
   {
@@ -89,12 +94,39 @@
    "fieldtype": "Link",
    "label": "Structure Engineer",
    "options": "Employee"
+  },
+  {
+   "fieldname": "site_visit__images_section",
+   "fieldtype": "Section Break",
+   "label": "Site Visit  Images"
+  },
+  {
+   "fieldname": "images",
+   "fieldtype": "Table",
+   "label": "Images",
+   "options": "Site Visit  images"
+  },
+  {
+   "fieldname": "signature_section",
+   "fieldtype": "Section Break",
+   "label": "Signature"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Signature",
+   "label": "Signature"
+  },
+  {
+   "fieldname": "table_template",
+   "fieldtype": "Link",
+   "label": "Table_template",
+   "options": "Site Visit Child Table"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-12 11:35:32.596927",
+ "modified": "2025-08-12 15:30:10.748741",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Site Visit",
