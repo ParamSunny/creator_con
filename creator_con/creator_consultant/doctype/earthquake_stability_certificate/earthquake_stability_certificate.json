@@ -1,0 +1,140 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:series_name",
+ "creation": "2025-08-12 21:30:53.342898",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_fax4",
+  "amended_from",
+  "series_name",
+  "issue_date",
+  "column_break_vfxa",
+  "project",
+  "details_section",
+  "proposal",
+  "column_break_oslg",
+  "owner_details",
+  "column_break_fkjq",
+  "architect_details",
+  "column_break_kgyl",
+  "engineer_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_fax4",
+   "fieldtype": "Section Break",
+   "label": "Date"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Earthquake Stability Certificate",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "series_name",
+   "fieldtype": "Data",
+   "label": "Series Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "issue_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Issue Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_vfxa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "proposal",
+   "fieldtype": "Small Text",
+   "label": "Proposal",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_oslg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "owner_details",
+   "fieldtype": "Small Text",
+   "label": "Owner Details",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_fkjq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "architect_details",
+   "fieldtype": "Small Text",
+   "label": "Architect Details",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_kgyl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "engineer_details",
+   "fieldtype": "Small Text",
+   "label": "Engineer Details",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-13 13:45:22.556870",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Earthquake Stability Certificate",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
