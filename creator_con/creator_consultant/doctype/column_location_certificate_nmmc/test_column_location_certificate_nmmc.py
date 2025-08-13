@@ -5,5 +5,5 @@
 from frappe.tests.utils import FrappeTestCase
 
 
-class TestSTRUCTURALSTABILITYNMMC(FrappeTestCase):
+class TestColumnLocationCertificateNMMC(FrappeTestCase):
 	pass

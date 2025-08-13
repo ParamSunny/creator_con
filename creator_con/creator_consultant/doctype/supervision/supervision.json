@@ -51,12 +51,6 @@
    "options": "Address"
   },
   {
-   "fetch_from": "project.custom_site_address",
-   "fieldname": "address",
-   "fieldtype": "Small Text",
-   "label": "Address"
-  },
-  {
    "fieldname": "reciever_details_section",
    "fieldtype": "Section Break",
    "label": "Reciever Details"
@@ -71,12 +65,18 @@
    "hidden": 1,
    "label": "Project",
    "options": "Project"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-02 14:36:52.790296",
+ "modified": "2025-08-13 13:29:14.956015",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Supervision",
