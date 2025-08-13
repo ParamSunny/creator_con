@@ -256,7 +256,7 @@ fixtures = [
     {
         "doctype": "Print Format",
         "filters": {
-            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","STRUCTURAL STABILITY NMMC"]]
+            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","STRUCTURAL STABILITY NMMC","Earthquake"]]
         }
     },
     {
