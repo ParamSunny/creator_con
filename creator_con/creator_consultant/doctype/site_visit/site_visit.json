@@ -8,19 +8,19 @@
   "job_details_section",
   "job_no",
   "customer",
-  "drawing_no",
-  "revision",
-  "structure_engineer",
-  "table_template",
+  "plot_no",
   "column_break_hmso",
   "site_visit_date",
-  "plot_no",
-  "section_break_xhbk",
-  "observation_if_any",
+  "structure_engineer",
+  "drawing_no",
+  "revision",
   "section_break_ekpg",
+  "table_template",
   "site_visit_table",
   "site_visit__images_section",
   "images",
+  "section_break_xhbk",
+  "observation_if_any",
   "signature_section",
   "signature"
  ],
@@ -57,7 +57,7 @@
   {
    "fieldname": "site_visit_table",
    "fieldtype": "Table",
-   "label": "Site Visit Table",
+   "label": "Site Visit Details",
    "options": "Site Visit Table"
   },
   {
@@ -119,14 +119,14 @@
   {
    "fieldname": "table_template",
    "fieldtype": "Link",
-   "label": "Table_template",
+   "label": "Site Visit Template",
    "options": "Site Visit Child Table"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-12 15:30:10.748741",
+ "modified": "2025-08-13 12:43:36.561431",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Site Visit",

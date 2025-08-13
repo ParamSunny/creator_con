@@ -25,8 +25,7 @@
    "fetch_from": "project_name.custom_site_address",
    "fieldname": "site_address",
    "fieldtype": "Data",
-   "label": "Site Address",
-   "options": "Project"
+   "label": "Site Address"
   },
   {
    "fieldname": "owner_names",
@@ -61,10 +60,10 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-08 11:05:10.134562",
+ "modified": "2025-08-13 13:07:19.408603",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
- "name": "STRUCTURAL STABILITY NMMC",
+ "name": "Column Location Certificate NMMC",
  "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [

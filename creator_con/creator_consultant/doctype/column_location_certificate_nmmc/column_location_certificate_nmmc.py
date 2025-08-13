@@ -5,5 +5,5 @@
 from frappe.model.document import Document
 
 
-class STRUCTURALSTABILITYNMMC(Document):
+class ColumnLocationCertificateNMMC(Document):
 	pass
