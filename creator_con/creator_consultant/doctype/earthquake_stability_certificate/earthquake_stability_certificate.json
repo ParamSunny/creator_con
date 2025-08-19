@@ -2,6 +2,7 @@
  "actions": [],
  "allow_rename": 1,
  "autoname": "format:STR/ESC/{YYYY}/{###}",
+ "autoname": "field:series_name",
  "creation": "2025-08-12 21:30:53.342898",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -17,6 +18,17 @@
   "proposal",
   "column_break_oslg",
   "architect_details",
+  "series_name",
+  "issue_date",
+  "column_break_vfxa",
+  "project",
+  "details_section",
+  "proposal",
+  "column_break_oslg",
+  "owner_details",
+  "column_break_fkjq",
+  "architect_details",
+  "column_break_kgyl",
   "engineer_details"
  ],
  "fields": [
@@ -34,6 +46,13 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "fieldname": "series_name",
+   "fieldtype": "Data",
+   "label": "Series Name",
+   "reqd": 1,
+   "unique": 1
   },
   {
    "allow_on_submit": 1,
@@ -86,6 +105,27 @@
    "reqd": 1
   },
   {
+   "fieldname": "owner_details",
+   "fieldtype": "Small Text",
+   "label": "Owner Details",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_fkjq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "architect_details",
+   "fieldtype": "Small Text",
+   "label": "Architect Details",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_kgyl",
+   "fieldtype": "Column Break"
+  },
+  {
    "allow_on_submit": 1,
    "fieldname": "engineer_details",
    "fieldtype": "Small Text",
@@ -103,12 +143,16 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
- "links": [],
  "modified": "2025-08-19 18:23:29.097775",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Earthquake Stability Certificate",
  "naming_rule": "Expression",
+ "modified": "2025-08-13 13:45:22.556870",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Earthquake Stability Certificate",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {

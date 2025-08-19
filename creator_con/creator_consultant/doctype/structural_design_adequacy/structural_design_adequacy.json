@@ -13,6 +13,7 @@
   "to",
   "reciever_address",
   "bmc",
+  "midc",
   "section_break_gass",
   "structural_specification",
   "column_break_rsvt",
@@ -106,6 +107,10 @@
    "fieldname": "bmc",
    "fieldtype": "Data",
    "label": "BMC",
+   "default": "MIDC",
+   "fieldname": "midc",
+   "fieldtype": "Data",
+   "label": "MIDC",
    "read_only": 1
   }
  ],
@@ -113,6 +118,7 @@
  "index_web_pages_for_search": 1,
  "links": [],
  "modified": "2025-08-19 16:36:28.997282",
+ "modified": "2025-08-19 13:11:19.502301",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Structural Design Adequacy",
