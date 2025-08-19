@@ -25,10 +25,11 @@
   {
    "fetch_from": "project_name.custom_site_address",
    "fieldname": "site_address",
-   "fieldtype": "Data",
+   "fieldtype": "Small Text",
    "label": "Site Address"
   },
   {
+   "fetch_from": "project_name.customer",
    "fieldname": "owner_names",
    "fieldtype": "Data",
    "label": "Owner Names"
@@ -69,8 +70,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-19 19:00:57.676033",
- "modified": "2025-08-13 13:07:19.408603",
+ "modified": "2025-08-19 23:34:44.342814",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Column Location Certificate NMMC",

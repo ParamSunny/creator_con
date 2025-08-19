@@ -50,7 +50,7 @@
   {
    "fetch_from": "proposal.custom_site_address",
    "fieldname": "owner_address",
-   "fieldtype": "Data",
+   "fieldtype": "Small Text",
    "label": "Site Address"
   },
   {
@@ -64,7 +64,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-07 18:47:07.127659",
+ "modified": "2025-08-20 00:03:09.077298",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Structural Stability MIDC",

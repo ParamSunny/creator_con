@@ -12,7 +12,6 @@
   "column_break_ovsl",
   "to",
   "reciever_address",
-  "bmc",
   "midc",
   "section_break_gass",
   "structural_specification",
@@ -64,7 +63,7 @@
   {
    "fieldname": "archtect",
    "fieldtype": "Data",
-   "label": "Archtect"
+   "label": "Architect"
   },
   {
    "fieldname": "ownerdeveloper",
@@ -102,12 +101,8 @@
    "label": "Site Address"
   },
   {
-   "default": "BMC",
-   "fetch_if_empty": 1,
-   "fieldname": "bmc",
-   "fieldtype": "Data",
-   "label": "BMC",
    "default": "MIDC",
+   "fetch_if_empty": 1,
    "fieldname": "midc",
    "fieldtype": "Data",
    "label": "MIDC",
@@ -117,8 +112,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-19 16:36:28.997282",
- "modified": "2025-08-19 13:11:19.502301",
+ "modified": "2025-08-19 23:45:02.443223",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Structural Design Adequacy",
