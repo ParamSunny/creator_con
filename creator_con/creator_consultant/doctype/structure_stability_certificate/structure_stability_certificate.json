@@ -38,14 +38,14 @@
    "default": "BMC",
    "fieldname": "bmc",
    "fieldtype": "Data",
-   "hidden": 1,
-   "label": "BMC"
+   "label": "BMC",
+   "read_only": 1
   },
   {
    "fieldname": "issue_date",
    "fieldtype": "Date",
    "in_list_view": 1,
-   "label": "Issue Date",
+   "label": "Posting Date",
    "reqd": 1
   },
   {
@@ -88,6 +88,7 @@
   },
   {
    "fetch_from": "customer.primary_address",
+   "fetch_if_empty": 1,
    "fieldname": "address",
    "fieldtype": "Text",
    "label": "Address"
@@ -97,7 +98,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-01 16:43:55.766577",
+ "modified": "2025-08-19 18:45:01.387176",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Structure Stability Certificate",

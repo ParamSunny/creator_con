@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "format:STR/ESC/{YYYY}/{###}",
  "autoname": "field:series_name",
  "creation": "2025-08-12 21:30:53.342898",
  "doctype": "DocType",
@@ -8,6 +9,15 @@
  "field_order": [
   "section_break_fax4",
   "amended_from",
+  "issue_date",
+  "column_break_vfxa",
+  "project",
+  "nmmc",
+  "details_section",
+  "owner_details",
+  "proposal",
+  "column_break_oslg",
+  "architect_details",
   "series_name",
   "issue_date",
   "column_break_vfxa",
@@ -79,6 +89,22 @@
   },
   {
    "allow_on_submit": 1,
+   "fetch_from": "project.customer",
+   "fetch_if_empty": 1,
+   "fieldname": "owner_details",
+   "fieldtype": "Link",
+   "label": "Owner Details",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "architect_details",
+   "fieldtype": "Data",
+   "label": "Architect Name",
+   "reqd": 1
+  },
+  {
    "fieldname": "owner_details",
    "fieldtype": "Small Text",
    "label": "Owner Details",
@@ -105,12 +131,23 @@
    "fieldtype": "Small Text",
    "label": "Engineer Details",
    "reqd": 1
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "nmmc",
+   "fieldtype": "Data",
+   "label": "NMMC",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
- "links": [],
+ "modified": "2025-08-19 18:23:29.097775",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Earthquake Stability Certificate",
+ "naming_rule": "Expression",
  "modified": "2025-08-13 13:45:22.556870",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
