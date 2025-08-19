@@ -9,6 +9,7 @@
   "project_name",
   "site_address",
   "owner_names",
+  "nmmc",
   "column_break_kcxm",
   "issue_date",
   "to",
@@ -55,12 +56,20 @@
    "fieldtype": "Date",
    "label": "Issue Date",
    "options": "project"
+  },
+  {
+   "default": "NMMC",
+   "fetch_if_empty": 1,
+   "fieldname": "nmmc",
+   "fieldtype": "Data",
+   "label": "NMMC",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-13 13:07:19.408603",
+ "modified": "2025-08-19 19:00:57.676033",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Column Location Certificate NMMC",

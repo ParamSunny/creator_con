@@ -35,15 +35,17 @@
   },
   {
    "fetch_from": "owners.primary_address",
+   "fetch_if_empty": 1,
    "fieldname": "address",
    "fieldtype": "Small Text",
    "label": "Address"
   },
   {
+   "default": "MIDC",
    "fieldname": "midc",
    "fieldtype": "Data",
-   "hidden": 1,
-   "label": "MIDC"
+   "label": "MIDC",
+   "read_only": 1
   },
   {
    "fieldname": "amended_form",
@@ -74,7 +76,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-05 14:11:56.462632",
+ "modified": "2025-08-19 17:38:33.634916",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Acceptance Letter",

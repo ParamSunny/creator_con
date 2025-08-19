@@ -12,7 +12,7 @@
   "column_break_ovsl",
   "to",
   "reciever_address",
-  "midc",
+  "bmc",
   "section_break_gass",
   "structural_specification",
   "column_break_rsvt",
@@ -101,17 +101,18 @@
    "label": "Site Address"
   },
   {
-   "default": "MIDC",
-   "fieldname": "midc",
+   "default": "BMC",
+   "fetch_if_empty": 1,
+   "fieldname": "bmc",
    "fieldtype": "Data",
-   "label": "MIDC",
+   "label": "BMC",
    "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-19 13:11:19.502301",
+ "modified": "2025-08-19 16:36:28.997282",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Structural Design Adequacy",
