@@ -151,7 +151,11 @@ doctype_js = {
 doc_events = {
     "Quotation": {
         "autoname": "creator_con.apis.quotation.autoname"
+    },
+    "Project": {
+        "autoname": "creator_con.apis.project.autoname"
     }
+
 }
 
 
