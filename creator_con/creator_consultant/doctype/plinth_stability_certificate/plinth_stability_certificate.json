@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-22 12:21:29.152420",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_details_section",
+  "project",
+  "customer",
+  "site_address",
+  "column_break_icgf",
+  "posting_date",
+  "name_of_architect"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Details "
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fetch_from": "project.customer",
+   "fetch_if_empty": 1,
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "column_break_icgf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "name_of_architect",
+   "fieldtype": "Data",
+   "label": "Name Of Architect"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fetch_if_empty": 1,
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Address",
+   "options": "Project"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date "
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-22 12:44:41.245347",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "PLINTH STABILITY CERTIFICATE",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
