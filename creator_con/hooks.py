@@ -45,8 +45,19 @@ app_license = "mit"
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
 doctype_js = {
-    "Quotation": "public/js/quotation.js"
+    "Quotation": "public/js/quotation.js",
+    "Quotation": "public/js/button.js",
+    "Supervision": "public/js/button.js",
+    "Structure Stability Certificate": "public/js/button.js",
+    "Structural Stability MIDC": "public/js/button.js",
+    "Structural Acceptance BMC": "public/js/button.js",
+    "Acceptance Letter": "public/js/button.js",
+    "Structural Design Adequacy": "public/js/button.js",
+    "Column Location Certificate NMMC": "public/js/button.js",
+    "Earthquake Stability Certificate": "public/js/button.js",
+    "Structural Supervision Letter": "public/js/button.js",
 }
+
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}

@@ -1,0 +1,45 @@
+const custom_pdf_print_format_map = {
+    "Quotation": "Quotation Print Format",
+    "Structure Stability Certificate":"Certificate Print",
+    "Supervision":"SUPERVISION LIST",
+    "Structural Stability MIDC":"STRUCTURAL STABILITY",
+    "Structural Acceptance BMC":"Structural Acceptance BMC",
+    "Acceptance Letter":"Acceptance Letter",
+    "Structural Design Adequacy":"Adequacy",
+    "Column Location Certificate NMMC":"Column Location Certificate NMMC",
+    "Earthquake Stability Certificate":"Earthquake",
+    "Structural Supervision Letter":"Structural Supervision Letter",
+};
+
+frappe.ui.form.on(cur_frm.doctype, {
+    refresh(frm) {
+        if (frm.is_new()) return;
+
+        const print_format = custom_pdf_print_format_map[frm.doctype];
+        if (!print_format) return;
+
+        frm.add_custom_button('Download PDF', () => {
+            const dialog = new frappe.ui.Dialog({
+                title: 'Download PDF Options',
+                fields: [
+                    {
+                        label: 'Include Footer?',
+                        fieldname: 'include_footer',
+                        fieldtype: 'Check',
+                        default: 1
+                    }
+                ],
+                primary_action_label: 'Download',
+                primary_action(values) {
+                    const with_footer = values.include_footer ? 1 : 0;
+                    const url = `/api/method/creator_con.apis.print_format.custom_download_pdf`+
+                        `?doctype=${frm.doctype}&docname=${frm.doc.name}&letterhead=${with_footer}`;
+                    window.open(url, '_blank');
+                    dialog.hide();
+                }
+            });
+            dialog.show();
+        });
+    }
+});
+
