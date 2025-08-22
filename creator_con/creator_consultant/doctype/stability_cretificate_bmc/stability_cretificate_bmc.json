@@ -1,0 +1,141 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-20 10:23:15.796313",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_lbii",
+  "project",
+  "customer_name",
+  "date",
+  "column_break_ujid",
+  "site_address_template",
+  "site_address",
+  "section_break_xxad",
+  "column_break_ilxn",
+  "bmc",
+  "architect_name",
+  "column_break_orns",
+  "site_details",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_lbii",
+   "fieldtype": "Section Break",
+   "label": "Customer Details"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fetch_from": "project.customer",
+   "fieldname": "customer_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Owner Name",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_xxad",
+   "fieldtype": "Section Break",
+   "label": "Site Details"
+  },
+  {
+   "fieldname": "column_break_ujid",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ilxn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "site_address_template",
+   "fieldtype": "Link",
+   "label": "Site Address Template",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Site Address",
+   "reqd": 1
+  },
+  {
+   "default": "BMC",
+   "fieldname": "bmc",
+   "fieldtype": "Data",
+   "label": "BMC",
+   "read_only": 1
+  },
+  {
+   "fieldname": "architect_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Architect Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_orns",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "site_details",
+   "fieldtype": "Small Text",
+   "label": "Site Details",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Stability Cretificate BMC",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-22 13:41:12.608016",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Stability Cretificate BMC",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
