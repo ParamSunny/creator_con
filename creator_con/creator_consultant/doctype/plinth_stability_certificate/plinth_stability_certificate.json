@@ -8,10 +8,11 @@
   "customer_details_section",
   "project",
   "customer",
-  "site_address",
+  "site_address_template",
   "column_break_icgf",
   "posting_date",
-  "name_of_architect"
+  "name_of_architect",
+  "site_address"
  ],
  "fields": [
   {
@@ -54,12 +55,19 @@
    "fieldname": "posting_date",
    "fieldtype": "Date",
    "label": "Posting Date "
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "site_address_template",
+   "fieldtype": "Link",
+   "label": "Site Address Template",
+   "options": "Address"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-22 12:44:41.245347",
+ "modified": "2025-08-22 18:38:55.776444",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "PLINTH STABILITY CERTIFICATE",
