@@ -1,0 +1,137 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-22 11:55:33.751623",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_details_section",
+  "project",
+  "customer",
+  "site_address",
+  "column_break_yysu",
+  "to",
+  "reciever",
+  "posting_date",
+  "bmc",
+  "section_break_drbb",
+  "structure",
+  "column_break_fnmt",
+  "measurement",
+  "thickness"
+ ],
+ "fields": [
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "to",
+   "fieldtype": "Link",
+   "label": "To",
+   "options": "Government Officials"
+  },
+  {
+   "fetch_from": "to.name_with_address",
+   "fetch_if_empty": 1,
+   "fieldname": "reciever",
+   "fieldtype": "Small Text",
+   "label": "Reciever",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "project.customer",
+   "fetch_if_empty": 1,
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "column_break_yysu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fetch_if_empty": 1,
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Address"
+  },
+  {
+   "fieldname": "section_break_drbb",
+   "fieldtype": "Section Break",
+   "label": "Site Details"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "structure",
+   "fieldtype": "Small Text",
+   "label": "Structural Specification"
+  },
+  {
+   "fieldname": "column_break_fnmt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "measurement",
+   "fieldtype": "Select",
+   "label": "Measurement",
+   "options": "\nm\ncm\nmm"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "thickness",
+   "fieldtype": "Float",
+   "label": "Thickness"
+  },
+  {
+   "fieldname": "customer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Details"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "default": "BMC",
+   "fieldname": "bmc",
+   "fieldtype": "Data",
+   "label": "BMC",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-22 13:08:32.208726",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "TO WHOM SO EVER IT MAY CONCERN",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
