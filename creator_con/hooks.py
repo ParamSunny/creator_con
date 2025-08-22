@@ -260,7 +260,7 @@ fixtures = [
     {
         "doctype": "Print Format",
         "filters": {
-            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","PLINTH STABILITY CERTIFICATE"]]
+            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE"]]
         }
     },
     {
