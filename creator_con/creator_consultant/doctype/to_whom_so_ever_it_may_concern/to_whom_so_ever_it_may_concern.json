@@ -8,6 +8,7 @@
   "customer_details_section",
   "project",
   "customer",
+  "site_address_template",
   "site_address",
   "column_break_yysu",
   "to",
@@ -106,12 +107,19 @@
    "fieldtype": "Data",
    "label": "BMC",
    "read_only": 1
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "site_address_template",
+   "fieldtype": "Link",
+   "label": "Site Address Template",
+   "options": "Address"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-22 13:08:32.208726",
+ "modified": "2025-08-22 17:49:59.431893",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "TO WHOM SO EVER IT MAY CONCERN",
