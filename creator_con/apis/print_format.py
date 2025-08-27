@@ -42,6 +42,7 @@ PRINT_FORMAT_MAP = {
     "Column Location Certificate NMMC":"Column Location Certificate NMMC",
     "Earthquake Stability Certificate":"Earthquake",
     "Structural Supervision Letter":"Structural Supervision Letter",
+    "DECLARATION OF STRUCTURAL ENGINEER":"DECLARATION OF STRUCTURAL ENGINEER.",
 }
 
 @frappe.whitelist()
