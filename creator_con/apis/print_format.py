@@ -43,6 +43,7 @@ PRINT_FORMAT_MAP = {
     "Earthquake Stability Certificate":"Earthquake",
     "Structural Supervision Letter":"Structural Supervision Letter",
     "DECLARATION OF STRUCTURAL ENGINEER":"DECLARATION OF STRUCTURAL ENGINEER.",
+    "STRUCTURAL STABILITY COMPLETION CERTIFICATE":"STRUCTURAL STABILITY COMPLETION CERTIFICATE",
 }
 
 @frappe.whitelist()
