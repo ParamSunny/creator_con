@@ -10,6 +10,7 @@ app_license = "mit"
 
 # required_apps = []
 
+
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [
 # 	{
@@ -58,6 +59,7 @@ doctype_js = {
     "Structural Supervision Letter": "public/js/button.js",
     "DECLARATION OF STRUCTURAL ENGINEER":"public/js/button.js",
     "STRUCTURAL STABILITY COMPLETION CERTIFICATE":"public/js/button.js",
+    "NMMC Acceptance letter":"public/js/button.js",
 }
 
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
@@ -273,7 +275,7 @@ fixtures = [
     {
         "doctype": "Print Format",
         "filters": {
-            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Cretificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE"]]
+            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Cretificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter"]]
         }
     },
     {

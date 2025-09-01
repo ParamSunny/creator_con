@@ -11,6 +11,7 @@ const custom_pdf_print_format_map = {
     "Structural Supervision Letter":"Structural Supervision Letter",
     "DECLARATION OF STRUCTURAL ENGINEER":"DECLARATION OF STRUCTURAL ENGINEER.",
     "STRUCTURAL STABILITY COMPLETION CERTIFICATE":"STRUCTURAL STABILITY COMPLETION CERTIFICATE",
+    "NMMC Acceptance letter":"NMMC Acceptance letter",
 };
 
 frappe.ui.form.on(cur_frm.doctype, {
