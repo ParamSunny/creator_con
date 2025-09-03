@@ -6,7 +6,7 @@ from frappe.model.document import Document
 from frappe.contacts.doctype.address.address import get_address_display
 
 
-class StabilityCretificateBMC(Document):
+class StabilityCertificateBMC(Document):
 	
 	def defore_save(self):
 

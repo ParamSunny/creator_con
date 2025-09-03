@@ -1,7 +1,7 @@
 // Copyright (c) 2025, Praxon Technovations and contributors
 // For license information, please see license.txt
 
-frappe.ui.form.on("Stability Cretificate BMC", {
+frappe.ui.form.on("Stability Certificate BMC", {
     refresh: function(frm) {
         frm.trigger("toggle_fields");
     },
@@ -33,7 +33,7 @@ frappe.ui.form.on("Stability Cretificate BMC", {
     }
 });
 
-frappe.ui.form.on("Stability Cretificate BMC", {
+frappe.ui.form.on("Stability Certificate BMC", {
 	
     site_address_template: function(frm) {
         if(!frm.doc.project && frm.doc.site_address_template) {

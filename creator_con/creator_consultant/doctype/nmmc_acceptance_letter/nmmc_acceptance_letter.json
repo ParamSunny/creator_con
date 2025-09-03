@@ -79,9 +79,11 @@
    "options": "Address"
   },
   {
+   "fetch_from": "project.customer",
    "fieldname": "customer_name",
-   "fieldtype": "Small Text",
-   "label": "Customer Name"
+   "fieldtype": "Link",
+   "label": "Customer Name",
+   "options": "Customer"
   },
   {
    "fetch_from": "project.custom_site_address",
@@ -99,7 +101,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-23 12:50:11.467483",
+ "modified": "2025-09-03 14:50:18.516692",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "NMMC Acceptance letter",

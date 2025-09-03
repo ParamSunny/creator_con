@@ -5,5 +5,5 @@
 from frappe.tests.utils import FrappeTestCase
 
 
-class TestAcceptanceLetter(FrappeTestCase):
+class TestAcceptanceLetterMIDC(FrappeTestCase):
 	pass
