@@ -5,5 +5,5 @@
 from frappe.tests.utils import FrappeTestCase
 
 
-class TestStabilityCretificateBMC(FrappeTestCase):
+class TestStabilityCertificateBMC(FrappeTestCase):
 	pass

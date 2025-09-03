@@ -63,7 +63,6 @@
   {
    "fieldname": "project",
    "fieldtype": "Link",
-   "hidden": 1,
    "label": "Project",
    "options": "Project"
   },
@@ -84,8 +83,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-19 17:44:43.362567",
- "modified": "2025-08-13 13:29:14.956015",
+ "modified": "2025-09-03 15:04:31.971103",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Supervision",
