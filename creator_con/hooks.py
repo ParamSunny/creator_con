@@ -278,7 +278,7 @@ fixtures = [
     {
         "doctype": "Print Format",
         "filters": {
-            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Cretificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter"]]
+            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Certificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter"]]
         }
     },
     {
