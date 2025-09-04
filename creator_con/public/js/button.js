@@ -16,6 +16,7 @@ const custom_pdf_print_format_map = {
     "DECLARATION OF STRUCTURAL ENGINEER":"DECLARATION OF STRUCTURAL ENGINEER.",
     "STRUCTURAL STABILITY COMPLETION CERTIFICATE":"STRUCTURAL STABILITY COMPLETION CERTIFICATE",
     "NMMC Acceptance letter":"NMMC Acceptance letter",
+    "Structural Lift Certificate":"Structural Lift Certificate"
 };
 
 frappe.ui.form.on(cur_frm.doctype, {

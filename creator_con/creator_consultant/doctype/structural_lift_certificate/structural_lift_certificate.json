@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-03 11:36:36.172062",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_details_section",
+  "posting_date",
+  "project",
+  "owner_name",
+  "site_address_template",
+  "site_address",
+  "column_break_niab",
+  "to",
+  "receiver_address",
+  "nmmc",
+  "site_details_section",
+  "measurement",
+  "top_elevation_height",
+  "terrace_slab_level",
+  "column_break_svbs",
+  "floors"
+ ],
+ "fields": [
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fetch_from": "project.customer",
+   "fetch_if_empty": 1,
+   "fieldname": "owner_name",
+   "fieldtype": "Link",
+   "label": "Owner name ",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "site_address_template",
+   "fieldtype": "Link",
+   "label": "Site Address Template",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fetch_if_empty": 1,
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Address"
+  },
+  {
+   "fieldname": "column_break_niab",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "to",
+   "fieldtype": "Link",
+   "label": "To",
+   "options": "Government Officials"
+  },
+  {
+   "fetch_from": "to.name_with_address",
+   "fetch_if_empty": 1,
+   "fieldname": "receiver_address",
+   "fieldtype": "Small Text",
+   "label": "Receiver Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "nmmc",
+   "fieldtype": "Select",
+   "label": "NMMC",
+   "options": "NMMC",
+   "read_only": 1
+  },
+  {
+   "fieldname": "site_details_section",
+   "fieldtype": "Section Break",
+   "label": "Site Details "
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "measurement",
+   "fieldtype": "Select",
+   "label": "Measurement ",
+   "options": "mm\ncm\nmeter"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "top_elevation_height",
+   "fieldtype": "Data",
+   "label": "Top Elevation Height"
+  },
+  {
+   "fieldname": "column_break_svbs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "floors",
+   "fieldtype": "Small Text",
+   "label": "Structural Specification "
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "terrace_slab_level",
+   "fieldtype": "Data",
+   "label": "Terrace Slab Level"
+  },
+  {
+   "fieldname": "customer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Details"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-03 13:30:16.207289",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Structural Lift Certificate",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
