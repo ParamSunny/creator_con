@@ -39,6 +39,7 @@ PRINT_FORMAT_MAP = {
     "Structural Acceptance BMC":"Structural Acceptance BMC",
     "Acceptance Letter MIDC":"Acceptance Letter",
     "Stability Certificate BMC":"Stability Certificate BMC",
+    "NMMC Supervision":"NMMC Supervision",
     "PLINTH STABILITY CERTIFICATE":"PLINTH STABILITY CERTIFICATE",
     "TO WHOM SO EVER IT MAY CONCERN":"TO WHOM SO EVER IT MAY CONCERN",
     "Structural Design Adequacy":"Adequacy",
