@@ -50,7 +50,8 @@ PRINT_FORMAT_MAP = {
     "STRUCTURAL STABILITY COMPLETION CERTIFICATE":"STRUCTURAL STABILITY COMPLETION CERTIFICATE",
     "NMMC Acceptance letter":"NMMC Acceptance letter",
     "Structural Lift Certificate":"Structural Lift Certificate", 
-    "Factory Form 1" : "Factory Form 1"
+    "Factory Form 1" : "Factory Form 1",
+    "STRUCTURE APPOINTMENT LETTER":"STRUCTURE APPOINTMENT LETTER",
 }
 
 @frappe.whitelist()
