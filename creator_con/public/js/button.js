@@ -9,6 +9,7 @@ const custom_pdf_print_format_map = {
     "Stability Certificate BMC":"Stability Certificate BMC",
     "PLINTH STABILITY CERTIFICATE":"PLINTH STABILITY CERTIFICATE",
     "TO WHOM SO EVER IT MAY CONCERN":"TO WHOM SO EVER IT MAY CONCERN",
+    "NMMC Supervision":"NMMC Supervision",
     "Column Location Certificate NMMC":"Column Location Certificate NMMC",
     "Earthquake Stability Certificate":"Earthquake",
     "Structural Supervision Letter":"Structural Supervision Letter",

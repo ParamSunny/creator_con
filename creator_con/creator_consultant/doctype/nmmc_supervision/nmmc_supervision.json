@@ -1,0 +1,126 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-04 10:43:22.545654",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_do9w",
+  "project",
+  "customer",
+  "site_address_template",
+  "site_address",
+  "column_break_dbnb",
+  "to",
+  "receiver_address",
+  "nmmc",
+  "certificate_number",
+  "posting_date",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_do9w",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fetch_from": "project.customer",
+   "fetch_if_empty": 1,
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "site_address_template",
+   "fieldtype": "Link",
+   "label": "Site Address Template",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fetch_if_empty": 1,
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Address"
+  },
+  {
+   "fieldname": "column_break_dbnb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to",
+   "fieldtype": "Link",
+   "label": "To",
+   "options": "Government Officials"
+  },
+  {
+   "fetch_from": "to.name_with_address",
+   "fieldname": "receiver_address",
+   "fieldtype": "Small Text",
+   "label": "Receiver Address"
+  },
+  {
+   "default": "NMMC",
+   "fieldname": "nmmc",
+   "fieldtype": "Data",
+   "label": "NMMC"
+  },
+  {
+   "fieldname": "certificate_number",
+   "fieldtype": "Select",
+   "label": "Certificate Number",
+   "options": "NMMCC/R/2024/APL/00180"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "NMMC Supervision",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-04 17:01:15.384493",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "NMMC Supervision",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

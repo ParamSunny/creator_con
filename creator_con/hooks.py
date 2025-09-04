@@ -56,6 +56,7 @@ doctype_js = {
     "TO WHOM SO EVER IT MAY CONCERN": "public/js/button.js",
     "Structural Acceptance BMC": "public/js/button.js",
     "Acceptance Letter MIDC": "public/js/button.js",
+    "NMMC Supervision": "public/js/button.js",
     "Structural Design Adequacy": "public/js/button.js",
     "Column Location Certificate NMMC": "public/js/button.js",
     "Earthquake Stability Certificate": "public/js/button.js",
@@ -278,7 +279,7 @@ fixtures = [
     {
         "doctype": "Print Format",
         "filters": {
-            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Certificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter"]]
+            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Certificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter","NMMC Supervision"]]
         }
     },
     {
