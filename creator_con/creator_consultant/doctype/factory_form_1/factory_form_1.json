@@ -1,0 +1,137 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-03 12:09:58.668157",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ckkf",
+  "project",
+  "site_address",
+  "column_break_jbrh",
+  "site_address_template",
+  "post_date",
+  "nmmc",
+  "section_break_ktlt",
+  "factory_name",
+  "factory_location",
+  "occupier_name",
+  "manufacturing_nature",
+  "column_break_ksal",
+  "floor_number",
+  "plan_num",
+  "examine_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_ksal",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "factory_name",
+   "fieldtype": "Data",
+   "label": "Name Of the Factory"
+  },
+  {
+   "fieldname": "factory_location",
+   "fieldtype": "Data",
+   "label": "Factory Location"
+  },
+  {
+   "fetch_from": "project.customer",
+   "fieldname": "occupier_name",
+   "fieldtype": "Data",
+   "label": "Name Of the Occupier"
+  },
+  {
+   "fieldname": "floor_number",
+   "fieldtype": "Data",
+   "label": "Floor Number"
+  },
+  {
+   "fieldname": "section_break_ckkf",
+   "fieldtype": "Section Break",
+   "label": "Site Address"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "column_break_jbrh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "site_address_template",
+   "fieldtype": "Link",
+   "label": "Site address Tempate",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Address"
+  },
+  {
+   "fieldname": "manufacturing_nature",
+   "fieldtype": "Data",
+   "label": "Nature Of Manufacturing"
+  },
+  {
+   "fieldname": "examine_date",
+   "fieldtype": "Date",
+   "label": "Examine Date"
+  },
+  {
+   "fieldname": "plan_num",
+   "fieldtype": "Data",
+   "label": "Plan no."
+  },
+  {
+   "fieldname": "section_break_ktlt",
+   "fieldtype": "Section Break",
+   "label": "Factory Details"
+  },
+  {
+   "fieldname": "post_date",
+   "fieldtype": "Date",
+   "label": "Date of Posting"
+  },
+  {
+   "default": "NMMC",
+   "fieldname": "nmmc",
+   "fieldtype": "Data",
+   "label": "NMMC",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-04 18:55:11.611087",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "Factory Form 1",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
