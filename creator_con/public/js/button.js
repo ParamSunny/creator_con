@@ -1,5 +1,5 @@
 const custom_pdf_print_format_map = {
-    "Quotation": "Quotation Print Format",
+    // "Quotation": "Quotation Print Format",
     "Structure Stability Certificate":"Certificate Print",
     "Supervision":"SUPERVISION LIST",
     "Structural Stability MIDC":"STRUCTURAL STABILITY",

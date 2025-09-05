@@ -47,7 +47,7 @@ app_license = "mit"
 # doctype_js = {"doctype" : "public/js/doctype.js"}
 doctype_js = {
     "Quotation": "public/js/quotation.js",
-    "Quotation": "public/js/button.js",
+    # "Quotation": "public/js/button.js",
     "Supervision": "public/js/button.js",
     "Stability Certificate BMC": "public/js/button.js",
     "PLINTH STABILITY CERTIFICATE": "public/js/button.js",

@@ -7,7 +7,7 @@ frappe.ui.form.on('Quotation', {
     custom_site_address: function(frm) {
         set_site_address_display(frm);
     },
-    
+
     custom_job_type: function (frm) {
         update_templates_and_table(frm);
     },
@@ -20,8 +20,48 @@ frappe.ui.form.on('Quotation', {
         if (frm.doc.custom_test_template) {
             fetch_tests_by_template(frm.doc.custom_test_template, frm);
         }
+    },
+
+    refresh: function(frm) {
+
+        frm.add_custom_button('Download PDF', () => {
+            const dialog = new frappe.ui.Dialog({
+                title: 'Download PDF Options',
+                fields: [
+                    {
+                        label: 'Include Footer?',
+                        fieldname: 'include_footer',
+                        fieldtype: 'Check',
+                        default: 1
+                    }
+                ],
+                primary_action_label: 'Download',
+                primary_action(values) {
+                    const with_footer = values.include_footer ? 1 : 0;
+                    const url = `/api/method/creator_con.apis.quotation.custom_download_pdf` +
+                        `?doctype=Quotation&docname=${frm.doc.name}&letterhead=${with_footer}`;
+                    window.open(url, '_blank');
+                    dialog.hide();
+                }
+            });
+            dialog.show();
+        });
+
+        if (frm.doc.docstatus === 1) {
+            frm.add_custom_button(__('Project'), function() {
+                frappe.new_doc('Project', {
+                    project_name: frm.doc.customer_name + " - " + frm.doc.name,
+                    customer: frm.doc.party_name,
+                    custom_quotation: frm.doc.name,
+                    expected_start_date: frappe.datetime.nowdate(),
+                    expected_end_date: frappe.datetime.add_days(frappe.datetime.nowdate(), 30),
+                    status: "Open"
+                });
+            }, __('Create'));
+        }
     }
 });
+
 
 function set_template_filters(frm) {
     frm.set_query("custom_job_sub_type", function () {

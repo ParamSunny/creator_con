@@ -32,7 +32,7 @@ from frappe.model.document import get_doc
 from frappe.utils.pdf import get_pdf
 
 PRINT_FORMAT_MAP = {
-    "Quotation": "Quotation Print Format",
+    # "Quotation": "Quotation Print Format",
     "Structure Stability Certificate":"Certificate Print",
     "Supervision":"SUPERVISION LIST",
     "Structural Stability MIDC":"STRUCTURAL STABILITY",
