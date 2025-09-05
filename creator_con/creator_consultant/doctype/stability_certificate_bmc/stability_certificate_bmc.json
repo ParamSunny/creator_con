@@ -104,7 +104,7 @@
    "fieldtype": "Link",
    "label": "Amended From",
    "no_copy": 1,
-   "options": "About Us Settings",
+   "options": "Stability Certificate BMC",
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
@@ -114,7 +114,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-05 13:53:11.067173",
+ "modified": "2025-09-05 13:54:35.212554",
  "modified_by": "avi.mathur@praxontech.com",
  "module": "Creator Consultant",
  "name": "Stability Certificate BMC",
