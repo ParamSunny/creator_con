@@ -54,7 +54,7 @@
    "fieldtype": "Link",
    "label": "Amended Form",
    "no_copy": 1,
-   "options": "Acceptance Letter MIDC",
+   "options": "About Us Settings",
    "print_hide": 1,
    "read_only": 1
   },
@@ -84,7 +84,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-05 13:20:26.927956",
+ "modified": "2025-09-05 13:52:57.529273",
  "modified_by": "avi.mathur@praxontech.com",
  "module": "Creator Consultant",
  "name": "Acceptance Letter MIDC",
