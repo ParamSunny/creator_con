@@ -20,7 +20,8 @@
   "column_break_ksal",
   "floor_number",
   "plan_num",
-  "examine_date"
+  "examine_date",
+  "license_number"
  ],
  "fields": [
   {
@@ -106,12 +107,18 @@
    "fieldtype": "Data",
    "label": "NMMC",
    "read_only": 1
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-04 18:55:11.611087",
+ "modified": "2025-09-07 16:09:47.313909",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Factory Form 1",
