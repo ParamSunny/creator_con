@@ -10,6 +10,7 @@
   "customer",
   "site_address_template",
   "site_address",
+  "license_number",
   "column_break_dbnb",
   "to",
   "receiver_address",
@@ -93,13 +94,19 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-04 17:01:15.384493",
+ "modified": "2025-09-07 16:06:31.776786",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "NMMC Supervision",

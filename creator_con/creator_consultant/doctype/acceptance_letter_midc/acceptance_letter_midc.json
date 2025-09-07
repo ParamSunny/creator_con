@@ -15,7 +15,8 @@
   "issue_date",
   "owners",
   "amended_form",
-  "project"
+  "project",
+  "license_number"
  ],
  "fields": [
   {
@@ -79,13 +80,19 @@
    "fieldtype": "Link",
    "label": "Project",
    "options": "Project"
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-05 13:54:45.167730",
- "modified_by": "avi.mathur@praxontech.com",
+ "modified": "2025-09-07 16:05:49.615085",
+ "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Acceptance Letter MIDC",
  "naming_rule": "Expression",

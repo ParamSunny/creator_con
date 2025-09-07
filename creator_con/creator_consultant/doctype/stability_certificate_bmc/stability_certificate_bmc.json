@@ -16,6 +16,7 @@
   "column_break_ilxn",
   "bmc",
   "architect_name",
+  "license_number",
   "column_break_orns",
   "site_details",
   "amended_from"
@@ -108,14 +109,20 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-05 13:54:35.212554",
- "modified_by": "avi.mathur@praxontech.com",
+ "modified": "2025-09-07 16:04:57.824840",
+ "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Stability Certificate BMC",
  "owner": "Administrator",
