@@ -18,8 +18,9 @@
   "nmmc",
   "section_break_jqnm",
   "expired_date",
-  "reg_no",
-  "creator_con_office_address"
+  "creator_con_office_address",
+  "column_break_tjob",
+  "license_number"
  ],
  "fields": [
   {
@@ -98,21 +99,25 @@
    "label": "Expired Date"
   },
   {
-   "fieldname": "reg_no",
-   "fieldtype": "Select",
-   "label": "Reg. No.",
-   "options": "\nNMMCC/R/2024/APL/00180"
-  },
-  {
    "fieldname": "creator_con_office_address",
    "fieldtype": "Small Text",
    "label": "Creator Con Office Address"
+  },
+  {
+   "fieldname": "column_break_tjob",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-22 23:43:06.137498",
+ "modified": "2025-09-08 17:27:55.925862",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "DECLARATION OF STRUCTURAL ENGINEER",

@@ -15,7 +15,6 @@
   "to",
   "receiver_address",
   "nmmc",
-  "certificate_number",
   "posting_date",
   "amended_from"
  ],
@@ -75,12 +74,6 @@
    "label": "NMMC"
   },
   {
-   "fieldname": "certificate_number",
-   "fieldtype": "Select",
-   "label": "Certificate Number",
-   "options": "NMMCC/R/2024/APL/00180"
-  },
-  {
    "fieldname": "posting_date",
    "fieldtype": "Date",
    "label": "Posting Date"
@@ -106,7 +99,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-07 16:06:31.776786",
+ "modified": "2025-09-08 17:42:15.300198",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "NMMC Supervision",
