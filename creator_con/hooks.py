@@ -47,7 +47,7 @@ app_license = "mit"
 # doctype_js = {"doctype" : "public/js/doctype.js"}
 doctype_js = {
     "Quotation": "public/js/quotation.js",
-    "Quotation": "public/js/button.js",
+    # "Quotation": "public/js/button.js",
     "Supervision": "public/js/button.js",
     "Stability Certificate BMC": "public/js/button.js",
     "PLINTH STABILITY CERTIFICATE": "public/js/button.js",
@@ -67,6 +67,7 @@ doctype_js = {
     "Structural Lift Certificate" : "public/js/button.js",
     "Factory Form 1":"public/js/button.js",
     "STRUCTURE APPOINTMENT LETTER":"public/js/button.js",
+    "Site Visit":"public/js/button.js"
 }
 
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
@@ -282,7 +283,7 @@ fixtures = [
     {
         "doctype": "Print Format",
         "filters": {
-            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Certificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter","NMMC Supervision","Structural Lift Certificate","Factory Form 1","STRUCTURE APPOINTMENT LETTER"]]
+            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Certificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter","NMMC Supervision","Structural Lift Certificate","Factory Form 1","STRUCTURE APPOINTMENT LETTER","Site Visit""]]
         }
     },
     {

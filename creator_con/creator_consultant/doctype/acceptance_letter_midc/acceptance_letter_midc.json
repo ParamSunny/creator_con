@@ -15,7 +15,8 @@
   "issue_date",
   "owners",
   "amended_form",
-  "project"
+  "project",
+  "license_number"
  ],
  "fields": [
   {
@@ -54,7 +55,7 @@
    "fieldtype": "Link",
    "label": "Amended Form",
    "no_copy": 1,
-   "options": "Acceptance Letter",
+   "options": "Acceptance Letter MIDC",
    "print_hide": 1,
    "read_only": 1
   },
@@ -79,12 +80,18 @@
    "fieldtype": "Link",
    "label": "Project",
    "options": "Project"
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-19 23:53:06.918512",
+ "modified": "2025-09-07 16:05:49.615085",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Acceptance Letter MIDC",

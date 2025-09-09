@@ -15,6 +15,7 @@
   "to",
   "receiver_address",
   "nmmc",
+  "license_number",
   "site_details_section",
   "measurement",
   "top_elevation_height",
@@ -121,12 +122,18 @@
    "fieldname": "customer_details_section",
    "fieldtype": "Section Break",
    "label": "Customer Details"
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-03 13:30:16.207289",
+ "modified": "2025-09-07 16:10:11.045742",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Structural Lift Certificate",
