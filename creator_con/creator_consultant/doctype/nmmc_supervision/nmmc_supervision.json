@@ -10,11 +10,11 @@
   "customer",
   "site_address_template",
   "site_address",
+  "license_number",
   "column_break_dbnb",
   "to",
   "receiver_address",
   "nmmc",
-  "certificate_number",
   "posting_date",
   "amended_from"
  ],
@@ -74,12 +74,6 @@
    "label": "NMMC"
   },
   {
-   "fieldname": "certificate_number",
-   "fieldtype": "Select",
-   "label": "Certificate Number",
-   "options": "NMMCC/R/2024/APL/00180"
-  },
-  {
    "fieldname": "posting_date",
    "fieldtype": "Date",
    "label": "Posting Date"
@@ -93,13 +87,19 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-04 17:01:15.384493",
+ "modified": "2025-09-08 17:42:15.300198",
  "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "NMMC Supervision",

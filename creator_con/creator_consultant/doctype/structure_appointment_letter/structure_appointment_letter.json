@@ -1,0 +1,111 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:STR/DCN/{YYYY}/{###}",
+ "creation": "2025-09-03 16:16:12.901154",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "project",
+  "customer",
+  "site_address_template",
+  "site_address",
+  "column_break_hhky",
+  "creator_consultant_address",
+  "posting_date",
+  "nmmc",
+  "section_break_irts",
+  "architect"
+ ],
+ "fields": [
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fetch_from": "project.customer",
+   "fetch_if_empty": 1,
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "site_address_template",
+   "fieldtype": "Link",
+   "label": "Site Address Template",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "project.custom_site_address",
+   "fetch_if_empty": 1,
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Address"
+  },
+  {
+   "fieldname": "column_break_hhky",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "CREATOR CONSULTANT  \n001, WING-A, Siddhivinayak Park,  \nSector 8A, Airoli, Navi Mumbai, \nMaharashtra 400708 ",
+   "fetch_if_empty": 1,
+   "fieldname": "creator_consultant_address",
+   "fieldtype": "Small Text",
+   "label": "CREATOR CONSULTANT ADDRESS"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "default": "NMMC",
+   "fieldname": "nmmc",
+   "fieldtype": "Data",
+   "label": "NMMC",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_irts",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "architect",
+   "fieldtype": "Data",
+   "label": "Architect"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-03 17:24:56.216768",
+ "modified_by": "Administrator",
+ "module": "Creator Consultant",
+ "name": "STRUCTURE APPOINTMENT LETTER",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

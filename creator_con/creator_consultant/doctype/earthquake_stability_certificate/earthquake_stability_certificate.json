@@ -15,7 +15,8 @@
   "owner_details",
   "proposal",
   "column_break_oslg",
-  "architect_details"
+  "architect_details",
+  "license_number"
  ],
  "fields": [
   {
@@ -106,14 +107,20 @@
    "fieldtype": "Data",
    "label": "NMMC",
    "read_only": 1
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Link",
+   "label": "License Number",
+   "options": "License Number"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-05 11:11:23.431605",
- "modified_by": "avi.mathur@praxontech.com",
+ "modified": "2025-09-07 16:09:13.457027",
+ "modified_by": "Administrator",
  "module": "Creator Consultant",
  "name": "Earthquake Stability Certificate",
  "owner": "Administrator",

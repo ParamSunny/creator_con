@@ -7,7 +7,7 @@ frappe.ui.form.on('Quotation', {
     custom_site_address: function(frm) {
         set_site_address_display(frm);
     },
-    
+
     custom_job_type: function (frm) {
         update_templates_and_table(frm);
     },
@@ -61,6 +61,7 @@ frappe.ui.form.on('Quotation', {
         }
     }
 });
+
 
 function set_template_filters(frm) {
     frm.set_query("custom_job_sub_type", function () {
