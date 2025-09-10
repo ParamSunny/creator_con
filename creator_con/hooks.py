@@ -66,6 +66,7 @@ doctype_js = {
     "NMMC Acceptance letter":"public/js/button.js",
     "Structural Lift Certificate" : "public/js/button.js",
     "Factory Form 1":"public/js/button.js",
+    "STRUCTURE APPOINTMENT LETTER":"public/js/button.js",
     "Site Visit":"public/js/button.js"
 }
 
@@ -282,7 +283,7 @@ fixtures = [
     {
         "doctype": "Print Format",
         "filters": {
-            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Certificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter","NMMC Supervision","Structural Lift Certificate","Factory Form 1", "Site Visit"]]
+            "name": ["in", ["Certificate Print","Quotation Print Format","SUPERVISION LIST","Acceptance Letter","STRUCTURAL STABILITY","Column Location Certificate NMMC","Earthquake","Adequacy","Structural Supervision Letter","Structural Acceptance BMC","TO WHOM SO EVER IT MAY CONCERN","PLINTH STABILITY CERTIFICATE","Stability Certificate BMC","DECLARATION OF STRUCTURAL ENGINEER.","STRUCTURAL STABILITY COMPLETION CERTIFICATE","NMMC Acceptance letter","NMMC Supervision","Structural Lift Certificate","Factory Form 1","STRUCTURE APPOINTMENT LETTER","Site Visit""]]
         }
     },
     {

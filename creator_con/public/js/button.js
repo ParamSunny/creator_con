@@ -18,6 +18,7 @@ const custom_pdf_print_format_map = {
     "NMMC Acceptance letter":"NMMC Acceptance letter",
     "Structural Lift Certificate":"Structural Lift Certificate",
     "Factory Form 1":"Factory Form 1",
+    "STRUCTURE APPOINTMENT LETTER":"STRUCTURE APPOINTMENT LETTER",
     "Site Visit":"Site Visit"
 };
 
